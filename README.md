@@ -6,6 +6,7 @@
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/ixxhuu/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0204-count-primes](https://github.com/ixxhuu/Leetcode/tree/master/0204-count-primes) |
+| [0322-coin-change](https://github.com/ixxhuu/Leetcode/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/ixxhuu/Leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Binary Search
 |  |
@@ -20,6 +21,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/ixxhuu/Leetcode/tree/master/0070-climbing-stairs) |
+| [0322-coin-change](https://github.com/ixxhuu/Leetcode/tree/master/0322-coin-change) |
 ## Memoization
 |  |
 | ------- |
@@ -72,4 +74,16 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/ixxhuu/Leetcode/tree/master/0347-top-k-frequent-elements) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/ixxhuu/Leetcode/tree/master/0322-coin-change) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/ixxhuu/Leetcode/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/ixxhuu/Leetcode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
