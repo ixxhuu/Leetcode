@@ -6,6 +6,7 @@
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/ixxhuu/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0204-count-primes](https://github.com/ixxhuu/Leetcode/tree/master/0204-count-primes) |
+| [0347-top-k-frequent-elements](https://github.com/ixxhuu/Leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Binary Search
 |  |
 | ------- |
@@ -43,4 +44,32 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/ixxhuu/Leetcode/tree/master/0204-count-primes) |
+## Hash Table
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/ixxhuu/Leetcode/tree/master/0347-top-k-frequent-elements) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/ixxhuu/Leetcode/tree/master/0347-top-k-frequent-elements) |
+## Sorting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/ixxhuu/Leetcode/tree/master/0347-top-k-frequent-elements) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/ixxhuu/Leetcode/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/ixxhuu/Leetcode/tree/master/0347-top-k-frequent-elements) |
+## Counting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/ixxhuu/Leetcode/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/ixxhuu/Leetcode/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
