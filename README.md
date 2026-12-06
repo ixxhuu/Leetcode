@@ -90,8 +90,13 @@
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/ixxhuu/Leetcode/tree/master/0344-reverse-string) |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/ixxhuu/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 ## String
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/ixxhuu/Leetcode/tree/master/0344-reverse-string) |
+## Linked List
+|  |
+| ------- |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/ixxhuu/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 <!---LeetCode Topics End-->
