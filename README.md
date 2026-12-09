@@ -21,6 +21,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/ixxhuu/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0070-climbing-stairs](https://github.com/ixxhuu/Leetcode/tree/master/0070-climbing-stairs) |
 | [0322-coin-change](https://github.com/ixxhuu/Leetcode/tree/master/0322-coin-change) |
 ## Memoization
@@ -90,15 +91,21 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/ixxhuu/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0344-reverse-string](https://github.com/ixxhuu/Leetcode/tree/master/0344-reverse-string) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/ixxhuu/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/ixxhuu/Leetcode/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/ixxhuu/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0344-reverse-string](https://github.com/ixxhuu/Leetcode/tree/master/0344-reverse-string) |
 ## Linked List
 |  |
 | ------- |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/ixxhuu/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/ixxhuu/Leetcode/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
