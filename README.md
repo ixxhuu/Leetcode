@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/ixxhuu/Leetcode/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/ixxhuu/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0204-count-primes](https://github.com/ixxhuu/Leetcode/tree/master/0204-count-primes) |
 | [0322-coin-change](https://github.com/ixxhuu/Leetcode/tree/master/0322-coin-change) |
@@ -92,6 +93,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ixxhuu/Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0031-next-permutation](https://github.com/ixxhuu/Leetcode/tree/master/0031-next-permutation) |
 | [0344-reverse-string](https://github.com/ixxhuu/Leetcode/tree/master/0344-reverse-string) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/ixxhuu/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/ixxhuu/Leetcode/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
