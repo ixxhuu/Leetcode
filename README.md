@@ -10,6 +10,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/ixxhuu/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0322-coin-change](https://github.com/ixxhuu/Leetcode/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/ixxhuu/Leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0496-next-greater-element-i](https://github.com/ixxhuu/Leetcode/tree/master/0496-next-greater-element-i) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/ixxhuu/Leetcode/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Binary Search
 |  |
@@ -55,6 +56,7 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/ixxhuu/Leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0496-next-greater-element-i](https://github.com/ixxhuu/Leetcode/tree/master/0496-next-greater-element-i) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -120,4 +122,12 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/ixxhuu/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
+## Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/ixxhuu/Leetcode/tree/master/0496-next-greater-element-i) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/ixxhuu/Leetcode/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
