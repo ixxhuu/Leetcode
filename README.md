@@ -12,12 +12,14 @@
 | [0347-top-k-frequent-elements](https://github.com/ixxhuu/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/ixxhuu/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/ixxhuu/Leetcode/tree/master/0525-contiguous-array) |
+| [1004-max-consecutive-ones-iii](https://github.com/ixxhuu/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/ixxhuu/Leetcode/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Binary Search
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/ixxhuu/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/ixxhuu/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
+| [1004-max-consecutive-ones-iii](https://github.com/ixxhuu/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 ## Math
 |  |
 | ------- |
@@ -120,11 +122,13 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/ixxhuu/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
+| [1004-max-consecutive-ones-iii](https://github.com/ixxhuu/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/ixxhuu/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0525-contiguous-array](https://github.com/ixxhuu/Leetcode/tree/master/0525-contiguous-array) |
+| [1004-max-consecutive-ones-iii](https://github.com/ixxhuu/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 ## Stack
 |  |
 | ------- |
