@@ -88,6 +88,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0226-invert-binary-tree](https://github.com/ixxhuu/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/ixxhuu/Leetcode/tree/master/0322-coin-change) |
 ## Knapsack Problem
 |  |
@@ -137,4 +138,16 @@
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/ixxhuu/Leetcode/tree/master/0496-next-greater-element-i) |
+## Tree
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/ixxhuu/Leetcode/tree/master/0226-invert-binary-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/ixxhuu/Leetcode/tree/master/0226-invert-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/ixxhuu/Leetcode/tree/master/0226-invert-binary-tree) |
 <!---LeetCode Topics End-->
