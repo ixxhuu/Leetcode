@@ -6,6 +6,7 @@
 | ------- |
 | [0031-next-permutation](https://github.com/ixxhuu/Leetcode/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/ixxhuu/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/ixxhuu/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0204-count-primes](https://github.com/ixxhuu/Leetcode/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/ixxhuu/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0322-coin-change](https://github.com/ixxhuu/Leetcode/tree/master/0322-coin-change) |
@@ -30,6 +31,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ixxhuu/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0070-climbing-stairs](https://github.com/ixxhuu/Leetcode/tree/master/0070-climbing-stairs) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/ixxhuu/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0322-coin-change](https://github.com/ixxhuu/Leetcode/tree/master/0322-coin-change) |
 ## Memoization
 |  |
