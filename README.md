@@ -10,6 +10,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ixxhuu/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0204-count-primes](https://github.com/ixxhuu/Leetcode/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/ixxhuu/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/ixxhuu/Leetcode/tree/master/0268-missing-number) |
 | [0322-coin-change](https://github.com/ixxhuu/Leetcode/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/ixxhuu/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/ixxhuu/Leetcode/tree/master/0496-next-greater-element-i) |
@@ -21,12 +22,14 @@
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/ixxhuu/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/ixxhuu/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/ixxhuu/Leetcode/tree/master/0268-missing-number) |
 | [1004-max-consecutive-ones-iii](https://github.com/ixxhuu/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 ## Math
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/ixxhuu/Leetcode/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/ixxhuu/Leetcode/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/ixxhuu/Leetcode/tree/master/0268-missing-number) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -62,6 +65,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ixxhuu/Leetcode/tree/master/0001-two-sum) |
+| [0268-missing-number](https://github.com/ixxhuu/Leetcode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/ixxhuu/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/ixxhuu/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/ixxhuu/Leetcode/tree/master/0525-contiguous-array) |
@@ -72,6 +76,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/ixxhuu/Leetcode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/ixxhuu/Leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Heap (Priority Queue)
 |  |
@@ -158,4 +163,8 @@
 | ------- |
 | [0100-same-tree](https://github.com/ixxhuu/Leetcode/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/ixxhuu/Leetcode/tree/master/0226-invert-binary-tree) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/ixxhuu/Leetcode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
