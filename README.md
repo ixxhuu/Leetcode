@@ -8,6 +8,7 @@
 | [0031-next-permutation](https://github.com/ixxhuu/Leetcode/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/ixxhuu/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ixxhuu/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0189-rotate-array](https://github.com/ixxhuu/Leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/ixxhuu/Leetcode/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/ixxhuu/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/ixxhuu/Leetcode/tree/master/0268-missing-number) |
@@ -28,6 +29,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/ixxhuu/Leetcode/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/ixxhuu/Leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/ixxhuu/Leetcode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/ixxhuu/Leetcode/tree/master/0268-missing-number) |
 ## Dynamic Programming
@@ -113,6 +115,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ixxhuu/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0031-next-permutation](https://github.com/ixxhuu/Leetcode/tree/master/0031-next-permutation) |
+| [0189-rotate-array](https://github.com/ixxhuu/Leetcode/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/ixxhuu/Leetcode/tree/master/0344-reverse-string) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/ixxhuu/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/ixxhuu/Leetcode/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
